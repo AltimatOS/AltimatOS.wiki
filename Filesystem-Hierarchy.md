@@ -125,10 +125,10 @@ The `/System/var/spool` hierarchy contains the mail spool and other queue-based 
 
 The `/System/var/tmp` directory contains any temporary or volitale temporary data that may need to exists between system reboots.
 
-## Users
+## /Users
 
 The `/Users` hierarchy is where user home directories are stored for normal people accounts and the `/Users/Shared` group directory for data that is shared between all people accounts on the system.
 
-## Volumes
+## /Volumes
 
 The `/Volumes` directory, much like on macOS, is used for auto-mounting removable storage and all secondary fixed-disk storage volumes.
