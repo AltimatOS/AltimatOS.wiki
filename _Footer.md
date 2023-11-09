@@ -1,3 +1,3 @@
 
-Copyright 2023, YggdrasilSoft, LLC.<br />
-Linux is a trademark of Linus Torvalds. All rights reserved.
+Copyright 2023, YggdrasilSoft, LLC. This wiki is under the CC BY-SA terms.<br />
+Linux is a registered trademark of Linus Torvalds
