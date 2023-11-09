@@ -4,6 +4,9 @@ This wiki page covers the design and features of the AltimatOS Linux-based opera
 
 ### Table of Contents:
 1. [Principles](#principles)
+   1. [Desktop Focused](#desktop-focused)
+   1. [Ease of Use](#ease-of-use)
+   1. [Breaking with Tradition](#breaking-with-tradition-where-it-makes-sense)
 1. [Features](#features)
 
 ## Principles
