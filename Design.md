@@ -46,7 +46,7 @@ AltimatOS will have the following features:
 - CinC built-in
   - OS Configuration tools will leverage CinC via overrides that allow the configuration code to set the OS settings
   - Allow easy reconfiguration of computer to use a centralized configuration management server
-- Adhere to an altered filesystem hierarchy layout, as discussed [here](/Filesystem-Hierarchy.md)
+- Adhere to an altered filesystem hierarchy layout, as discussed [here](Filesystem-Hierarchy.md)
 - Only support UEFI boot so that in the future, Secure Boot will be the default, and required way to boot AltimatOS
 - Utiliitze modern systems tools:
   - For now, use all components that ship with SystemD
